@@ -1,0 +1,67 @@
+Desert Drive: Realistic Car Sim
+An independent driving life simulator. Unofficial, fan-made, not affiliated with, endorsed by or connected to any vehicle manufacturer.
+
+# Car models
+Sedan body and SUV body: models by Nieve5677 (sketchfab.com/niev). Seats and belts: model by Armored Wave (sketchfab.com). Engine bays: scans by Williamdavies and MattMakesSwords - Scans (sketchfab.com).
+Licence: Creative Commons Attribution 4.0, creativecommons.org/licenses/by/4.0. All of them were changed: right-hand drive, moving parts, new materials, badges removed, new cabins.
+
+# Car and world sounds, CC BY 4.0
+Recordings from freesound.org, cut and mixed for the game. Licence: creativecommons.org/licenses/by/4.0
+
+__bernicetredoux, freesound.org/s/655285
+Calcuttan, freesound.org/s/188060
+Dan_AudioFile, freesound.org/s/592391
+designerschoice, freesound.org/s/816212
+designerschoice, freesound.org/s/811233
+digifishmusic, freesound.org/s/73691
+dkaufman, freesound.org/s/121288
+eddybennet, freesound.org/s/226381
+F.M.Audio, freesound.org/s/552053
+F.M.Audio, freesound.org/s/552050
+F.M.Audio, freesound.org/s/552049
+F.M.Audio, freesound.org/s/552052
+felinorama, freesound.org/s/725189
+Garuda1982, freesound.org/s/538915
+InspectorJ, freesound.org/s/365921
+JaimeLopes, freesound.org/s/591104
+JakLocke, freesound.org/s/261110
+joedeshon, freesound.org/s/117419
+luminadii, freesound.org/s/336768
+mikiko850, freesound.org/s/854335
+Mossy4, freesound.org/s/388289
+NeilSeggar, freesound.org/s/335622
+nightcustard, freesound.org/s/827681
+phonoflora, freesound.org/s/201181
+quetzalcontla, freesound.org/s/623627
+soundmary, freesound.org/s/194967
+Stephane_Carreau, freesound.org/s/505559
+tim.kahn, freesound.org/s/65175
+Troutpack, freesound.org/s/590124
+WaveAdventurer, freesound.org/s/702718
+
+# Sounds, CC BY 3.0
+Recordings from freesound.org, cut and mixed for the game. Licence: creativecommons.org/licenses/by/3.0
+
+afterguard, freesound.org/s/41849
+Audionautics, freesound.org/s/134024
+cumesoftware, freesound.org/s/54707
+heyim89yearsold, freesound.org/s/259978
+Percy Duke, freesound.org/s/23872
+Soundholder, freesound.org/s/425655
+StevenBrown, freesound.org/s/128439
+
+# Sounds given freely, CC0
+Thank you: 200221-WeanBekker, ahill86, aidansamuel, alaskajf, amholma, animeshb, audible-edge, AugustSandberg, blaukreuz, bruno.auzet, cabled_mess, chromakei, cookies+policy, craigsmith, crockerg, cyanidecup45, Daleonfire, Defelozedd94, deleted_user_7146007, dhallcomposer, dslrguide, DylanTheFish, e9118586020, eZZin, FALL-E, felix.blume, FillSoko, Filmscore, flood-mix, giddster, GrayJoy, greenlinker, GryffDavid, harrisonlace, Ian_G, jackjames_tomknevitt, jackthemurray, Jadeth30, jdr3productions, jedspear, jeneveev, Joblez, johanwestling, johnnydekk, JohnsonBrandEditing, JoMungus, kangaroovindaloo, kennydoug, kijjaz, Kinoton, kyles, leonelmail, loganzsound, macdaddyno1, magnuswaker, MainQND, Marschal, martian, mdayalan, mickyman5000, MioMeg, MixMessiah, modusmogulus, moosegravy, morganpurkis, NickPeeters, nmscher, Nox_Sound, OBXJohn, orion.ibert, OwlStorm, paulocorona, paulprit, peqdavid5, pushkin, Pól, qubodup, Qvantor, richwise, RyanKingArt, Sadiquecat, SamuelGremaud, serøutōnin--deprivəd, sethlind, SignatureSoundsOrg, sound_catcher99, SpliceSound, squareal, squidge316, SuperPhat, Tetrisrocker, the_epic1357, thecommondanger, thefsoundman, thegoose09, TRP, vestibule-door, Vrymaa, warrenXG, Wigglesworth, WryFighter, xkeril, YannSauvin, zombieallen, zoombackcamera, Zott820, BigSoundBank, OpenGameArt.
+
+# Music, land and things
+Music of the radio: OpenGameArt (CC0). Ground, sky, trees, furniture and props: Poly Haven (CC0). Fonts: Chakra Petch, Rajdhani, DSEG (SIL Open Font License).
+
+# People
+Bodies: Microsoft Rocketbox avatars (MIT License, Copyright (c) Microsoft Corporation). Movements: Adobe Mixamo.
+
+# Engine
+Made with Godot Engine, godotengine.org. Copyright (c) 2014-present Godot Engine contributors, Copyright (c) 2007-2014 Juan Linietsky, Ariel Manzur. MIT License.
+
+---- MIT License (Godot Engine, Microsoft Rocketbox) ----
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+Third-party notices of the engine itself: godotengine.org/license

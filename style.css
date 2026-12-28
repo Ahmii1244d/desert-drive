@@ -1,0 +1,100 @@
+@font-face { font-family: "Chakra Petch"; src: url(fonts/ChakraPetch-Bold.ttf); font-weight: 700; font-display: swap }
+@font-face { font-family: "Rajdhani"; src: url(fonts/Rajdhani-SemiBold.ttf); font-weight: 600; font-display: swap }
+:root {
+  --plaster: #dcdfe0;      /* the garage wall */
+  --tar: #232a33;          /* the road */
+  --plate: #f3b61f;        /* number plates */
+  --sand: #c98d4b;
+  --dusk: #7a5560;
+  --night: #14233a;        /* the city after nine */
+  --light: #f3f5f6;
+  --edge: clamp(1.25rem, 5vw, 5rem);
+}
+* { box-sizing: border-box; margin: 0 }
+html { scroll-behavior: smooth }
+body { font: 600 1.1875rem/1.5 "Rajdhani", system-ui, sans-serif; color: var(--tar); background: var(--plaster) }
+h1, h2, h3, strong, em, time { font-family: "Chakra Petch", system-ui, sans-serif; font-weight: 700; font-style: normal; line-height: 1.12; text-wrap: balance }
+h2 { font-size: clamp(1.75rem, 4vw, 3rem); max-width: 22ch }
+h3 { font-size: clamp(1.35rem, 2vw, 1.75rem) }
+p { max-width: 58ch }
+img { display: block; width: 100%; height: auto }
+a { color: inherit }
+:focus-visible { outline: 3px solid var(--plate); outline-offset: 4px }
+main > section { padding: clamp(4rem, 9vw, 8rem) var(--edge) }
+
+.plate { display: inline-block; padding: .7em 1.1em .62em; border: 3px solid #14181d; border-radius: 7px; background: var(--plate); color: #14181d; box-shadow: 0 0 0 3px var(--plate); font: 700 1.125rem/1.1 "Chakra Petch", sans-serif; text-decoration: none; cursor: pointer }
+.plate:hover { background: #ffc93d; box-shadow: 0 0 0 3px #ffc93d }
+.plain { padding: .75em .25em; border: 0; background: none; color: inherit; font: 700 1.125rem/1.1 "Chakra Petch", sans-serif; text-decoration: underline; text-underline-offset: .35em; text-decoration-thickness: 2px; cursor: pointer }
+[data-soon]::after { content: " (opens soon)"; font-weight: 600 }
+
+.hero { position: relative; display: flex; flex-direction: column; justify-content: space-between; min-height: 100svh; padding: 1.5rem var(--edge) clamp(2.5rem, 7vh, 5rem); color: var(--light); background: var(--night); overflow: hidden }
+.hero-film { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgb(16 24 38 / .82), rgb(16 24 38 / .28) 45%, rgb(16 24 38 / .05) 70%, rgb(16 24 38 / .4)) }
+.hero > nav, .hero-words { position: relative; z-index: 1 }
+nav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.25rem) }
+nav a { padding: .5rem 0; text-decoration: none }
+nav a:hover { text-decoration: underline; text-underline-offset: .35em }
+.mark { display: flex; align-items: center; gap: .6rem; margin-right: auto; font: 700 1.125rem/1 "Chakra Petch", sans-serif }
+.mark img { width: 34px }
+h1 { font-size: clamp(3.25rem, 12vw, 9.5rem); line-height: .92; letter-spacing: -.02em; margin-left: -.04em }
+.hero-words p { margin-top: 1.25rem; font-size: clamp(1.1875rem, 1.7vw, 1.5rem); line-height: 1.4; max-width: 46ch }
+.hero-words .plates { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; margin-top: 2rem }
+
+.hooks { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: 2.5rem clamp(1.5rem, 4vw, 4rem); padding: 0; margin-top: 3rem; list-style: none; border-top: 14px solid #aeb5b9 }
+.key { position: relative; display: flex; flex-direction: column; gap: .75rem; height: 100%; margin-top: 3.5rem; padding: 3.25rem 1.6rem 1.5rem; background: var(--tar); color: var(--light); border-radius: 1.6rem 1.6rem .6rem .6rem; text-decoration: none; transform-origin: 50% -3.5rem; transition: transform .5s cubic-bezier(.3, 1.6, .5, 1) }
+.key::before { content: ""; position: absolute; left: 50%; top: -3.6rem; width: 2.6rem; height: 5.2rem; translate: -50% 0; border: 5px solid #8b949a; border-radius: 1.4rem }
+.key::after { content: ""; position: absolute; left: 50%; top: .85rem; width: 1.5rem; height: 1.5rem; translate: -50% 0; border-radius: 50%; background: var(--plaster); z-index: -1 }
+.key strong { font-size: 1.6rem }
+.key span { flex: 1 }
+.key em { font-size: 1.35rem; color: var(--plate) }
+.key:hover, .key:focus-visible { transform: rotate(-3deg) }
+li:nth-child(2) .key:hover { transform: rotate(2.5deg) }
+
+.day { color: var(--light); background: linear-gradient(to bottom, #4f7fa8, #8aa0a8 18%, var(--sand) 46%, var(--dusk) 70%, var(--night) 90%) }
+.day ol { display: grid; gap: clamp(3rem, 7vw, 6rem); padding: 0; margin-top: clamp(2.5rem, 5vw, 4.5rem); list-style: none }
+.day li { display: grid; grid-template-columns: 7fr 4fr; gap: clamp(1.25rem, 4vw, 4rem); align-items: end }
+.day li:nth-child(even) { grid-template-columns: 4fr 7fr }
+.day li:nth-child(even) img { order: 2 }
+.day li > div { padding-bottom: .5rem; text-shadow: 0 1px 14px rgb(20 28 40 / .45) }
+.day time { display: block; font-size: 1.125rem; margin-bottom: .6rem }
+.day h3 { font-size: clamp(1.75rem, 3vw, 2.5rem); margin-bottom: .75rem }
+
+.cars { color: var(--light); background: var(--night) }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: clamp(1.5rem, 3vw, 3rem); margin-top: 3rem }
+figcaption h3 { margin: 1.25rem 0 .5rem }
+.works { columns: 17rem; column-gap: 3rem; margin-top: 3.5rem; padding: 0; list-style: none }
+.works li { padding: .7rem 0; border-bottom: 1px solid rgb(243 245 246 / .22); break-inside: avoid }
+
+.kit { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: clamp(2rem, 5vw, 5rem); align-items: center }
+.kit p, .kit pre { margin-top: 1.5rem }
+pre { padding: 1.25rem 1.5rem; overflow-x: auto; background: var(--tar); color: var(--light); border-radius: .4rem; font: 1rem/1.6 ui-monospace, Consolas, monospace }
+
+.ask { background: #cdd2d4 }
+.ask h2 { margin-bottom: 2rem }
+details { max-width: 52rem; border-top: 2px solid rgb(35 42 51 / .25) }
+details:last-of-type { border-bottom: 2px solid rgb(35 42 51 / .25) }
+summary { padding: 1.1rem 0; font: 700 1.25rem/1.3 "Chakra Petch", sans-serif; cursor: pointer }
+details p { padding-bottom: 1.4rem }
+
+.news form { display: flex; flex-wrap: wrap; align-items: end; gap: 1rem; margin-top: 2rem }
+.news[hidden], [hidden] { display: none !important }
+label { flex-basis: 100% }
+input { min-width: min(22rem, 100%); padding: .75rem 1rem; border: 2px solid var(--tar); border-radius: 7px; background: #fff; color: var(--tar); font: inherit }
+.talk { display: flex; flex-wrap: wrap; gap: 2rem; margin-top: 1.75rem }
+
+footer { padding: 2.5rem var(--edge) 3rem; background: var(--tar); color: var(--light); font-size: 1.0625rem }
+footer p + p { margin-top: .4rem }
+dialog { margin: auto; width: min(94vw, 72rem); padding: 1rem 1.25rem 1.25rem; border: 0; border-radius: .6rem; background: var(--night); color: var(--light) }
+dialog::backdrop { background: rgb(10 16 26 / .86) }
+#screen > * { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000 }
+
+@media (max-width: 44rem) {
+  .hooks { gap: 1.25rem }
+  .key { margin-top: 4.25rem }
+  .hero::after { background: linear-gradient(to top, rgb(16 24 38 / .9), rgb(16 24 38 / .72) 42%, rgb(16 24 38 / .05) 68%, rgb(16 24 38 / .4)) }
+  .day li, .day li:nth-child(even) { grid-template-columns: 1fr }
+  .day li:nth-child(even) img { order: 0 }
+  .day li > div { padding: 0 }
+  nav a:not(.mark) { display: none }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .key { transition: none } }

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desert Drive: Realistic Car Sim</title>
+<meta name="description" content="A right-hand-drive driving life sim in a small Pakistani city at the edge of the desert. Pick a key off the garage wall and be the Boss for a day. Free demo for Windows.">
+<meta property="og:title" content="Desert Drive: Realistic Car Sim">
+<meta property="og:description" content="Pick a key off the garage wall and be the Boss for a day. Free demo for Windows.">
+<meta property="og:image" content="https://ahmii1244d.github.io/desert-drive/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <video class="hero-film" autoplay muted loop playsinline poster="img/hero.jpg" aria-hidden="true"><source src="video/hero.mp4" type="video/mp4"></video>
+  <nav aria-label="Page">
+    <a class="mark" href="#top"><img src="img/sign.png" alt="" width="34" height="34">Desert Drive</a>
+    <a href="#day">The day</a><a href="#cars">Cars</a><a href="#kit">Godot kit</a>
+  </nav>
+  <div class="hero-words" id="top">
+    <h1>Desert Drive</h1>
+    <p>Driving, life, business, off-road and parking in one game. Pick a key off the garage wall and be the Boss for a day.</p>
+    <p class="plates"><a class="plate" data-link="demo">Play the free demo</a><button class="plain" id="watch">Watch the trailer</button></p>
+  </div>
+</header>
+
+<main>
+<section class="wall" aria-labelledby="wall-title">
+  <h2 id="wall-title">The key you take is the one you drive</h2>
+  <ul class="hooks">
+    <li><a class="key" data-link="demo"><strong>Free demo</strong><span>One evening as the Boss. 5 to 10 minutes, then drive on as long as you like.</span><em>Free</em></a></li>
+    <li><a class="key" data-link="full"><strong>Full game</strong><span>Drive, run the mill, take on 14 parking missions and the 4x4 trail. Your demo save carries over.</span><em>$7.99</em></a></li>
+    <li><a class="key" data-link="kit"><strong>Godot starter kit</strong><span>The cockpit, dials and physics as a Godot 4 project, for your own game.</span><em>$24.99</em></a></li>
+  </ul>
+</section>
+
+<section class="day" id="day" aria-labelledby="day-title">
+  <h2 id="day-title">From the garage to the last street light</h2>
+  <ol>
+    <li><img src="img/day1.jpg" alt="The garage with the key wall" loading="lazy"><div><time>4:10 pm</time><h3>Open up</h3><p>Your garage has a keypad, and you choose the number. The keys hang inside. Push the button and the car starts with the key still in your pocket.</p></div></li>
+    <li><img src="img/day2.jpg" alt="An attendant fills the car at the petrol station" loading="lazy"><div><time>4:25 pm</time><h3>Fill up</h3><p>Bashir comes to your window and asks how much. Tanks, oil, brakes and tyres run down like real ones.</p></div></li>
+    <li><img src="img/day3.jpg" alt="The desk in the mill office with a file on the screen" loading="lazy"><div><time>4:50 pm</time><h3>Do the files</h3><p>The cotton mill is yours, and so is the paperwork. Leave it lying and the mill loses money.</p></div></li>
+    <li><img src="img/day4.jpg" alt="The sedan on the desert road at sunset" loading="lazy"><div><time>6:30 pm</time><h3>Take the long way</h3><p>Sand, a mountain pass, and a trail only the 4x4 gets through. The sun goes down while you drive.</p></div></li>
+    <li><img src="img/day5.jpg" alt="The city at night from the driver's seat" loading="lazy"><div><time>9:00 pm</time><h3>Sound the horn</h3><p>Shafique knows it and opens the garage. Parked badly? Akram walks over and puts it right.</p></div></li>
+  </ol>
+</section>
+
+<section class="cars" id="cars" aria-labelledby="cars-title">
+  <h2 id="cars-title">Two cars that behave like cars</h2>
+  <div class="pair">
+    <figure><img src="img/car1.jpg" alt="White sedan in the garage" loading="lazy"><figcaption><h3>2012 Sedan RHD</h3><p>Needle dials, soft springs, front-wheel drive. Every switch in the cabin works: look at it and click.</p></figcaption></figure>
+    <figure><img src="img/car2.jpg" alt="Black four wheel drive in the garage" loading="lazy"><figcaption><h3>2018 4x4 SUV</h3><p>Low range, centre diff lock, downhill assist, a reversing camera, and two tonnes to place with care.</p></figcaption></figure>
+  </div>
+  <ul class="works">
+    <li>Working mirrors, all three</li><li>Wipers that clear an arc</li><li>Tyres that puncture and burst</li><li>Bumpers that fold where you hit</li><li>Sand, mud and water that slow you</li><li>A driver who brings the car you call for</li><li>Eight saved games</li><li>English, with Roman Urdu subtitles</li>
+  </ul>
+</section>
+
+<section class="kit" id="kit" aria-labelledby="kit-title">
+  <div>
+    <h2 id="kit-title">Building your own driving game?</h2>
+    <p>The car is also a starter kit for Godot 4.8: right-hand-drive cockpit, needle dials, pocket-key start, tyres, gearbox, sounds, three driving presets and a desert road. All of it is GDScript you can read.</p>
+    <pre><code>var rig = CarRig.new()
+rig.preset = "suv_4x4_2018"
+add_child(rig)</code></pre>
+    <p><a class="plate" data-link="kit">Get the Godot kit</a></p>
+  </div>
+  <img src="img/kit.jpg" alt="The starter kit's desert road seen from the driver's seat" loading="lazy">
+</section>
+
+<section class="ask" aria-labelledby="ask-title">
+  <h2 id="ask-title">Before you download</h2>
+  <details><summary>Will it run on my computer?</summary><p>Windows 10 or 11, 64-bit. It was made and tested on an office laptop with an Intel Core i5-8365U and Intel UHD 620 graphics: about 40 to 60 frames a second on Low or Medium at 1080p. Any graphics card with its own memory is faster. It takes 700 MB of disk.</p></details>
+  <details><summary>Why does the first start take so long?</summary><p>The game prepares its materials for your graphics card. That takes a few minutes, once. Later starts are much faster.</p></details>
+  <details><summary>Windows says it protected my PC</summary><p>The program is new and not signed yet. Choose More info, then Run anyway. Only do that with the file from the itch.io page linked here.</p></details>
+  <details><summary>Does it need the internet?</summary><p>No. One player, no account, no ads, nothing to buy inside.</p></details>
+</section>
+
+<section class="news" id="news" aria-labelledby="news-title" hidden>
+  <h2 id="news-title">Hear about the next update</h2>
+  <form id="letter" method="post" hidden><label for="mail">Your e-mail</label><input id="mail" name="email" type="email" autocomplete="email" required><button class="plate" type="submit">Send me updates</button></form>
+  <p class="talk"><a id="whatsapp" hidden>Write on WhatsApp</a><a id="email" hidden>Write an e-mail</a></p>
+</section>
+</main>
+
+<footer>
+  <p>Unofficial fan-made simulator, not affiliated with any manufacturer. All car names in the game are fictional.</p>
+  <p>Models and sounds by other artists are used under Creative Commons licences and named in the <a href="credits.txt">credits</a>.</p>
+</footer>
+
+<dialog id="film" aria-label="Trailer"><button class="plain" id="shut">Close</button><div id="screen"></div></dialog>
+<script src="config.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
